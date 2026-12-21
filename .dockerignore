@@ -1,0 +1,19 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+.git
+.dockerignore
+.worktrees
+.omo
+.senpi
+.env
+.env.*
+!.env.example
+**/node_modules
+**/dist
+**/coverage
+**/__pycache__
+**/*.h5
+**/*.keras
+**/*.pkl
+**/*.joblib
+ML/models
+ML/**/checkpoint.txt

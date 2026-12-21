@@ -1,0 +1,58 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/coverage/
+*.local
+
+# Logs
+**/logs/
+**.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ML model weights and generated artifacts
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.pb
+ML/models/
+ML/**/checkpoint.txt
+ML/notebooks/*.csv
+ML/notebooks/*.svg
+
+# Worktrees and editor/OS files
+.slim/deepwork/
+.worktrees/
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Lighthouse / Playwright run artifacts
+.lh/
+test-results/
+playwright-report/

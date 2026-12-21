@@ -1,0 +1,16 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+apiVersion: v1
+kind: Service
+metadata:
+  name: ml-news
+  namespace: tensorforce
+  labels:
+    app: ml-news
+spec:
+  type: ClusterIP
+  selector:
+    app: ml-news
+  ports:
+    - name: http
+      port: 5050
+      targetPort: http

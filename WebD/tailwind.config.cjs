@@ -1,0 +1,81 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: ["./index.html", "./src/**/*.{js,jsx,ts,tsx}"],
+  darkMode: "class",
+  theme: {
+    fontFamily: {
+      sans: ['"IBM Plex Sans"', '"IBM Plex Sans Fallback"', "ui-sans-serif", "system-ui", "sans-serif"],
+      mono: ['"IBM Plex Mono"', '"IBM Plex Mono Fallback"', "ui-monospace", "monospace"],
+      poppins: ['"IBM Plex Sans"', '"IBM Plex Sans Fallback"', "ui-sans-serif", "system-ui", "sans-serif"],
+    },
+    screens: {
+      xs: "480px",
+      sm: "640px",
+      md: "768px",
+      lg: "1024px",
+      xl: "1280px",
+      "2xl": "1536px",
+    },
+    extend: {
+      colors: {
+        page: "var(--color-page)",
+        deep: "var(--color-deep)",
+        card: "var(--color-card)",
+        raised: "var(--color-raised)",
+        fg: "var(--color-fg)",
+        secondary: "var(--color-secondary)",
+        muted: "var(--color-muted)",
+        line: "var(--color-line)",
+        accent: "var(--color-accent)",
+        "accent-ink": "var(--color-accent-ink)",
+        "on-accent": "var(--color-on-accent)",
+        positive: "var(--color-positive)",
+        negative: "var(--color-negative)",
+        "on-positive": "var(--color-on-positive)",
+        "on-negative": "var(--color-on-negative)",
+        focus: "var(--color-focus)",
+        primary: "var(--color-page)",
+        secondary2: "var(--color-accent)",
+        dimWhite: "var(--color-secondary)",
+        dimBlue: "var(--color-accent)",
+        "main-bg": "var(--color-page)",
+        "main-dark-bg": "var(--color-page)",
+        "secondary-dark-bg": "var(--color-deep)",
+        "light-gray": "var(--color-deep)",
+        "half-transparent": "color-mix(in srgb, var(--color-page) 50%, transparent)",
+      },
+      backgroundColor: {
+        "main-bg": "var(--color-page)",
+        "main-dark-bg": "var(--color-page)",
+        "secondary-dark-bg": "var(--color-deep)",
+        "light-gray": "var(--color-deep)",
+        "half-transparent": "color-mix(in srgb, var(--color-page) 50%, transparent)",
+      },
+      borderColor: {
+        color: "var(--color-line)",
+      },
+      borderWidth: {
+        1: "1px",
+      },
+      width: {
+        400: "400px",
+        760: "760px",
+        780: "780px",
+        800: "800px",
+        1000: "1000px",
+        1200: "1200px",
+        1400: "1400px",
+      },
+      height: {
+        80: "80px",
+      },
+      minHeight: {
+        590: "590px",
+      },
+      fontSize: {
+        14: "14px",
+      },
+    },
+  },
+  plugins: [],
+};
