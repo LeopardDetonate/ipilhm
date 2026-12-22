@@ -1,6 +1,6 @@
 # Core ML / training stack (Python 3.11 recommended)
 numpy==1.26.3
-pandas==2.0.3
+pandas==3.1.2
 scikit-learn==1.5.0
 tensorflow==2.15.1
 yfinance==0.2.36
